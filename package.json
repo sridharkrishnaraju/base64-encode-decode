@@ -1,0 +1,13 @@
+{
+  "name": "@sgbp/base64-tool",
+  "version": "1.0.0",
+  "description": "Base64 encode and decode text, UTF-8 safe, in the browser. Zero-dependency Web Component.",
+  "type": "module",
+  "main": "base64-tool.js",
+  "unpkg": "base64-tool.js",
+  "files": ["base64-tool.js", "README.md"],
+  "keywords": ["web-component", "custom-element", "base64 encoder", "base64 decoder", "decode base64"],
+  "homepage": "https://sgbp.tech/tools/base64-encode-decode",
+  "author": "SGBP — Singapore Build Partners (https://sgbp.tech)",
+  "license": "MIT"
+}
