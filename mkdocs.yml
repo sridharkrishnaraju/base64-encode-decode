@@ -1,0 +1,8 @@
+site_name: Base64 Encoder / Decoder
+site_description: Base64 encode and decode text, UTF-8 safe, in the browser.
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Usage & API: usage.md
+  - Guide: guide.md
